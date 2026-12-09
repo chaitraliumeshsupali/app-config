@@ -1,3 +1,4 @@
-environment=prod
+environment=test
+change-env
 port=8080
 timeout=30
