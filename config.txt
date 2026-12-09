@@ -3,3 +3,4 @@ change-env
 port=8080
 timeout=30
 max_users=5
+retries=3
