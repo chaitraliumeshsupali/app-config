@@ -2,3 +2,4 @@ environment=test
 change-env
 port=8080
 timeout=30
+max_users=5
